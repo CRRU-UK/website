@@ -4,15 +4,15 @@
 
 .button {
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   padding: 15px;
   font-size: 16px;
   line-height: 22px;
-  border: 2px solid variables.$global-color-primary-dark;
-  border-radius: variables.$global-border-radius;
   text-align: center;
   text-decoration: none;
+  border: 2px solid variables.$global-color-primary-dark;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
     padding: 10px;
@@ -21,20 +21,20 @@
   }
 
   &:hover {
-    text-decoration: underline;
     color: color.adjust(variables.$global-color-primary-dark, $blackness: 10%);
-    border-color: color.adjust(variables.$global-color-primary-dark, $blackness: 10%);
+    text-decoration: underline;
     background: variables.$global-color-primary-light;
+    border-color: color.adjust(variables.$global-color-primary-dark, $blackness: 10%);
   }
 }
 
 .inline {
   display: inline-flex;
-  margin-top: math.div(variables.$global-spacing-large, 2);
   padding: 10px;
+  margin-top: math.div(variables.$global-spacing-large, 2);
 
   @include variables.breakpoint("small") {
-    margin-top: math.div(variables.$global-spacing-small, 2);
     padding: 8px;
+    margin-top: math.div(variables.$global-spacing-small, 2);
   }
 }

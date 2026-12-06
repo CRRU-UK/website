@@ -54,16 +54,16 @@ html {
 
 body {
   min-width: 320px;
-  font-weight: 500;
   font-family: variables.$global-font-primary;
   font-size: variables.$global-font-size-large;
-  line-height: variables.$global-font-line-height;
-  color: variables.$global-color-body;
-  text-rendering: optimizeLegibility;
+  font-weight: 500;
   font-feature-settings: "liga" on;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  line-height: variables.$global-font-line-height;
+  color: variables.$global-color-body;
   background: variables.$global-color-background;
+  text-rendering: optimizeLegibility;
 
   @include variables.breakpoint("small") {
     font-size: variables.$global-font-size-small;
@@ -71,8 +71,8 @@ body {
 
   &.menu,
   &.no-scroll {
-    overflow: hidden;
     height: 100%;
+    overflow: hidden;
   }
 }
 
@@ -80,18 +80,18 @@ body {
 *::before,
 *::after {
   box-sizing: inherit;
-  margin: 0;
   padding: 0;
+  margin: 0;
 }
 
 button {
-  cursor: pointer;
-  border: 0;
   padding: 0;
   font: inherit;
   color: inherit;
+  cursor: pointer;
   outline: inherit;
   background: none;
+  border: 0;
 }
 
 main {
@@ -102,16 +102,16 @@ main {
   @include meta.load-css("layout/columns");
 
   > article {
-    margin: 0 auto;
     max-width: variables.$global-max-width;
     padding: (variables.$global-spacing-large * 1.5) variables.$global-padding-large 0;
+    margin: 0 auto;
     background: bottom right repeat-y transparent;
 
     @include variables.breakpoint("small") {
-      margin-top: variables.$global-spacing-small * 1.5;
       padding: 0 variables.$global-padding-small;
-      background-size: 40%;
+      margin-top: variables.$global-spacing-small * 1.5;
       background-position-x: 85%;
+      background-size: 40%;
     }
 
     > *:first-child {
@@ -127,8 +127,8 @@ main {
 main .grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  place-items: start stretch;
   gap: variables.$global-spacing-large * 1.5 variables.$global-spacing-large;
+  place-items: start stretch;
 
   @include variables.breakpoint("medium") {
     grid-template-columns: 1fr 1fr;
@@ -143,30 +143,30 @@ main .grid {
 main .details {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-start;
   align-items: flex-start;
-  margin: (variables.$global-spacing-large * 0.5) auto 0;
-  padding: 0 variables.$global-padding-large;
+  justify-content: flex-start;
   max-width: variables.$global-max-width;
+  padding: 0 variables.$global-padding-large;
+  margin: (variables.$global-spacing-large * 0.5) auto 0;
   list-style: none;
 
   @include variables.breakpoint("small") {
-    margin-top: variables.$global-spacing-small;
     padding: 0 variables.$global-padding-small;
+    margin-top: variables.$global-spacing-small;
   }
 }
 
 main .details > li {
-  margin: 0;
   padding: 0;
+  margin: 0;
 }
 
 main .details > .date,
 main .details > .category {
   display: flex;
   flex-direction: row;
-  justify-content: flex-start;
   align-items: center;
+  justify-content: flex-start;
   margin-right: variables.$global-spacing-large;
   font-weight: 500;
   color: variables.$global-color-body;
@@ -179,21 +179,21 @@ main .details > .category {
 
   &::before {
     $size: 24px;
-
-    content: "";
     display: block;
-    margin-right: 8px;
     width: $size;
     height: $size;
+    margin-right: 8px;
+
+    content: "";
     background: center center no-repeat transparent;
     background-size: contain;
 
     @include variables.breakpoint("small") {
       $size: 14px;
-
-      margin-right: 5px;
       width: $size;
       height: $size;
+
+      margin-right: 5px;
     }
   }
 }
@@ -211,35 +211,35 @@ main .details > .category::before {
 .banner-30-years {
   display: flex;
   flex-direction: row;
-  justify-content: center;
-  align-items: center;
   align-content: center;
+  align-items: center;
+  justify-content: center;
   width: 100%;
   height: variables.$global-banner-height-large;
-  font-weight: 700;
   font-size: variables.$global-font-size-small;
+  font-weight: 700;
   color: variables.$global-color-body;
   background: variables.$global-color-primary;
 
   @include variables.breakpoint("small") {
-    font-size: 12px;
     height: variables.$global-banner-height-small;
+    font-size: 12px;
   }
 }
 
 .banner-30-years::before {
-  content: "";
   display: block;
-  margin-right: 5px;
   width: 20px;
   height: 20px;
+  margin-right: 5px;
+  content: "";
   background: center center no-repeat transparent;
-  background-size: contain;
   background-image: url("../../public/images/icons/popper.svg");
+  background-size: contain;
 
   @include variables.breakpoint("small") {
-    margin-right: 5px;
     width: 12px;
     height: 12px;
+    margin-right: 5px;
   }
 }

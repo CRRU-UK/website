@@ -8,9 +8,9 @@ h3,
 h4,
 h5,
 h6 {
-  color: variables.$global-color-body;
   font-family: variables.$global-font-secondary;
   font-weight: 700;
+  color: variables.$global-color-body;
 }
 
 a {
@@ -22,11 +22,11 @@ a {
   }
 
   &.external::after {
-    content: "";
     display: inline-block;
-    margin-left: 5px;
     width: 12px;
     height: 12px;
+    margin-left: 5px;
+    content: "";
     background: url("../../../public/images/icons/external.svg") center center no-repeat transparent;
     background-size: contain;
 
@@ -119,22 +119,22 @@ p {
 
 ul,
 ol {
-  list-style-position: outside;
+  padding-left: math.div(variables.$global-font-spacing-large, 2);
   margin-top: variables.$global-font-spacing-large;
   margin-bottom: variables.$global-font-spacing-large;
   margin-left: variables.$global-font-spacing-large;
-  padding-left: math.div(variables.$global-font-spacing-large, 2);
+  list-style-position: outside;
 
   @include variables.breakpoint("small") {
+    padding-left: variables.$global-font-spacing-small;
     margin-top: variables.$global-font-spacing-small;
     margin-bottom: variables.$global-font-spacing-small;
     margin-left: variables.$global-font-spacing-small;
-    padding-left: variables.$global-font-spacing-small;
   }
 
   &.no-list {
-    margin-left: 0;
     padding-left: 0;
+    margin-left: 0;
     list-style: none;
   }
 }
@@ -153,21 +153,21 @@ ol > li {
 }
 
 blockquote {
-  margin: variables.$global-spacing-large auto;
-  padding: variables.$global-padding-large;
   width: 90%;
-  border-radius: variables.$global-border-radius;
+  padding: variables.$global-padding-large;
+  margin: variables.$global-spacing-large auto;
   color: variables.$global-color-body;
   background: variables.$global-color-primary-dark;
+  border-radius: variables.$global-border-radius;
 
   > *:first-child {
     margin-top: 0;
   }
 
   @include variables.breakpoint("small") {
-    margin: variables.$global-spacing-small auto;
-    padding: variables.$global-padding-small;
     width: 90%;
+    padding: variables.$global-padding-small;
+    margin: variables.$global-spacing-small auto;
   }
 }
 
@@ -181,12 +181,12 @@ hr {
 
   &::before {
     $size: 32px;
-
-    content: "";
-    margin: 0 auto;
     display: block;
     width: $size;
     height: $size;
+    margin: 0 auto;
+
+    content: "";
     background: url("../../../public/images/icons/horizontal-rule.svg") center center no-repeat;
     background-size: contain;
   }
@@ -195,11 +195,11 @@ hr {
 iframe,
 .video {
   display: block;
-  margin: variables.$global-spacing-large auto 0;
-  border: 0;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
+  margin: variables.$global-spacing-large auto 0;
+  border: 0;
 
   @include variables.breakpoint("small") {
     margin-top: variables.$global-spacing-small;
@@ -207,8 +207,8 @@ iframe,
 }
 
 table {
-  margin: 20px auto 40px;
   width: 100%;
+  margin: 20px auto 40px;
   border-spacing: 0;
 
   @include variables.breakpoint("small") {
@@ -242,6 +242,6 @@ table tr:last-child > td {
 }
 
 table p {
-  margin: 0;
   padding: 0;
+  margin: 0;
 }

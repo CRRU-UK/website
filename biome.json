@@ -1,12 +1,18 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
   "vcs": {
     "enabled": true,
     "clientKind": "git",
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**", "!!**/.next", "!!**/coverage", "!**/*.gen.ts", "!public"]
+    "includes": [
+      "**",
+      "!!**/.next",
+      "!!**/coverage",
+      "!**/*.gen.ts",
+      "!public"
+    ]
   },
   "formatter": {
     "enabled": true,
@@ -15,7 +21,12 @@
     "lineEnding": "lf",
     "lineWidth": 100,
     "bracketSameLine": false,
-    "bracketSpacing": true
+    "bracketSpacing": false
+  },
+  "json": {
+    "formatter": {
+      "expand": "always"
+    }
   },
   "linter": {
     "enabled": true,
@@ -37,7 +48,9 @@
         "useComponentExportOnlyModules": {
           "level": "warn",
           "options": {
-            "allowExportNames": ["getServerSideProps"]
+            "allowExportNames": [
+              "getServerSideProps"
+            ]
           }
         }
       }
@@ -63,7 +76,10 @@
   },
   "overrides": [
     {
-      "includes": ["**/*.test.ts", "**/*.test.tsx"],
+      "includes": [
+        "**/*.test.ts",
+        "**/*.test.tsx"
+      ],
       "linter": {
         "rules": {
           "suspicious": {

@@ -7,9 +7,9 @@
 .container {
   display: flex;
   flex-direction: row;
-  margin: 0 auto;
   width: 100%;
   max-width: variables.$global-catalogue-max-width;
+  margin: 0 auto;
   overflow: hidden;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
@@ -24,21 +24,21 @@ $grid-spacing-medium: math.div(variables.$global-spacing-medium, 2);
 $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
 
 .main {
-  margin: 0;
-  padding: 0;
   width: 100%;
   max-width: none;
+  padding: 0;
+  margin: 0;
 
   @media (min-width: variables.$global-catalogue-max-width) {
-    border-left: 2px solid variables.$global-color-catalogue;
     border-bottom: 2px solid variables.$global-color-catalogue;
+    border-left: 2px solid variables.$global-color-catalogue;
     border-bottom-left-radius: variables.$global-border-radius;
   }
 
   > .wrapper {
-    border-top: 2px solid variables.$global-color-catalogue;
     padding: (variables.$global-padding-large + math.div(variables.$global-padding-large, 2))
       variables.$global-padding-large;
+    border-top: 2px solid variables.$global-color-catalogue;
 
     @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
       padding: (variables.$global-padding-medium + math.div(variables.$global-padding-medium, 2))
@@ -55,10 +55,10 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
 .main h1 {
   display: block;
   margin: 0 0 variables.$global-spacing-large;
-  font-weight: 700;
-  font-size: 38px;
-  line-height: 38px;
   font-family: variables.$global-font-primary;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 38px;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
     margin-bottom: variables.$global-spacing-medium;
@@ -78,10 +78,10 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
   flex-direction: row;
   align-items: center;
   margin-bottom: 15px;
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 18px;
   font-family: variables.$global-font-primary;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 18px;
   color: variables.$global-color-body-dark;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
@@ -97,14 +97,14 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
   }
 
   &::before {
-    content: "";
     display: block;
-    margin-right: 5px;
     width: 32px;
     height: 24px;
-    background-position: center center;
-    background-repeat: no-repeat;
+    margin-right: 5px;
+    content: "";
     background-color: transparent;
+    background-repeat: no-repeat;
+    background-position: center center;
     background-size: contain;
 
     @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
@@ -123,11 +123,11 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
 }
 
 .info {
-  margin: 0;
-  padding: 0;
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: $grid-spacing-large $grid-spacing-large;
+  padding: 0;
+  margin: 0;
   list-style: none;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
@@ -142,9 +142,9 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
 
 .info > li {
   position: relative;
-  margin: 0;
-  padding: 20px;
   grid-column: span 2;
+  padding: 20px;
+  margin: 0;
   font-size: 22px;
   font-weight: 700;
   line-height: 22px;
@@ -152,8 +152,8 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
   border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
-    padding: 18px;
     grid-column: span 1;
+    padding: 18px;
     font-size: 18px;
     line-height: 18px;
   }
@@ -165,10 +165,10 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
   }
 
   &.no-image {
-    opacity: 0.5;
     font-size: 18px;
-    line-height: 18px;
     font-weight: 500;
+    line-height: 18px;
+    opacity: 0.5;
 
     @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
       font-size: 14px;
@@ -179,12 +179,12 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
   > b {
     display: flex;
     flex-direction: row;
-    justify-content: flex-start;
     align-items: center;
+    justify-content: flex-start;
     margin-bottom: 12px;
     font-size: 18px;
-    line-height: 18px;
     font-weight: 500;
+    line-height: 18px;
     color: variables.$global-color-grey;
 
     @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
@@ -194,13 +194,13 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
     }
 
     &::before {
-      content: "";
       display: block;
-      margin-right: 5px;
       min-width: 14px;
       min-height: 24px;
-      background-position: center center;
+      margin-right: 5px;
+      content: "";
       background-repeat: no-repeat;
+      background-position: center center;
       background-size: contain;
     }
   }
@@ -238,12 +238,12 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
   }
 
   &.info-item-other-images > ul {
-    margin: 0 auto;
-    padding: 0;
-    list-style: none;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+    padding: 0;
+    margin: 0 auto;
+    list-style: none;
 
     @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
       grid-template-columns: repeat(2, 1fr);
@@ -258,8 +258,8 @@ $grid-spacing-small: math.div(variables.$global-spacing-small, 2);
   .unknown {
     display: inline-flex;
     flex-direction: row;
-    justify-content: flex-start;
     align-items: center;
+    justify-content: flex-start;
     font-style: italic;
     color: variables.$global-color-body-dark;
 
@@ -308,25 +308,25 @@ $sections: (
 }
 
 .last-updated {
-  margin: variables.$global-spacing-large auto 0;
-  padding: 0 variables.$global-padding-large;
   display: block;
   max-width: variables.$global-catalogue-max-width;
+  padding: 0 variables.$global-padding-large;
+  margin: variables.$global-spacing-large auto 0;
   font-size: 16px;
   line-height: 16px;
   color: variables.$global-color-body-dark;
   text-align: left;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
-    margin-top: variables.$global-spacing-medium;
     padding: 0 variables.$global-padding-medium;
+    margin-top: variables.$global-spacing-medium;
     font-size: 14px;
     line-height: 14px;
   }
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
-    margin-top: variables.$global-spacing-small;
     padding: 0 variables.$global-padding-small;
+    margin-top: variables.$global-spacing-small;
     font-size: 12px;
     line-height: 12px;
     text-align: center;
@@ -343,45 +343,45 @@ $sidebar-corner-inset: variables.$global-spacing-small;
 
 .sidebar {
   display: flex;
+  flex-shrink: 0;
   flex-direction: column;
   align-items: center;
-  flex-shrink: 0;
-  padding: $sidebar-corner-inset 0 variables.$global-padding-large;
   width: $sidebar-size-large;
-  border-left: 2px solid variables.$global-color-catalogue;
-  border-bottom: 2px solid variables.$global-color-catalogue;
-  border-bottom-left-radius: variables.$global-border-radius;
+  padding: $sidebar-corner-inset 0 variables.$global-padding-large;
   background: top left repeat url("../../../../public/images/catalogue-background.svg")
     variables.$global-color-catalogue-light;
+  border-bottom: 2px solid variables.$global-color-catalogue;
+  border-left: 2px solid variables.$global-color-catalogue;
+  border-bottom-left-radius: variables.$global-border-radius;
 
   @media (min-width: variables.$global-catalogue-max-width) {
     border-right: 2px solid variables.$global-color-catalogue;
-    border-bottom-left-radius: 0;
     border-bottom-right-radius: variables.$global-border-radius;
+    border-bottom-left-radius: 0;
   }
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
-    padding: $sidebar-corner-inset 0 variables.$global-padding-medium;
     width: $sidebar-size-medium;
+    padding: $sidebar-corner-inset 0 variables.$global-padding-medium;
   }
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
-    padding: $sidebar-corner-inset 0 variables.$global-padding-small;
     width: 100%;
+    padding: $sidebar-corner-inset 0 variables.$global-padding-small;
+    border-top: 2px solid variables.$global-color-catalogue;
     border-left: 0;
     border-radius: 0;
-    border-top: 2px solid variables.$global-color-catalogue;
   }
 }
 
 .no-data {
   margin-top: variables.$global-padding-large;
-  opacity: 0.7;
   font-size: 24px;
   font-weight: 700;
   line-height: 24px;
-  text-align: center;
   color: variables.$global-color-catalogue-dark;
+  text-align: center;
+  opacity: 0.7;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
     margin-top: variables.$global-padding-medium;
@@ -401,13 +401,13 @@ $sidebar-corner-inset: variables.$global-spacing-small;
   flex-direction: row;
   align-items: center;
   padding: 12px 15px;
-  border-radius: variables.$global-border-radius;
   font-size: 16px;
   line-height: 16px;
   color: rgba(variables.$global-color-body, 0.7);
   text-decoration: none;
-  border: 2px solid variables.$global-color-catalogue;
   background: variables.$global-color-background;
+  border: 2px solid variables.$global-color-catalogue;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
     padding: 8px 10px;
@@ -422,19 +422,19 @@ $sidebar-corner-inset: variables.$global-spacing-small;
   }
 
   &::before {
-    content: "";
-    opacity: 0.7;
     display: block;
-    margin-right: 10px;
     min-width: 16px;
     min-height: 16px;
+    margin-right: 10px;
+    content: "";
     background: center center no-repeat;
     background-size: contain;
+    opacity: 0.7;
 
     @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
-      margin-right: 8px;
       min-width: 12px;
       min-height: 12px;
+      margin-right: 8px;
     }
   }
 }
@@ -459,10 +459,10 @@ $sidebar-corner-inset: variables.$global-spacing-small;
 }
 
 .sidebar-links {
-  margin-top: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
+  margin-top: auto;
 
   > a + a {
     margin-top: variables.$global-spacing-small;

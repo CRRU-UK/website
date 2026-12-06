@@ -2,19 +2,19 @@
 @use "../../scss/variables";
 
 section.note {
-  margin: math.div(variables.$global-spacing-large, 2) 0
-    math.div(variables.$global-spacing-large, 2) variables.$global-spacing-large;
-  margin-right: -(variables.$global-spacing-large);
   float: right;
   width: 350px;
   padding: math.div(variables.$global-padding-large, 2);
-  border-radius: variables.$global-border-radius;
+  margin: math.div(variables.$global-spacing-large, 2) 0
+    math.div(variables.$global-spacing-large, 2) variables.$global-spacing-large;
+  margin-right: -(variables.$global-spacing-large);
   background: variables.$global-color-grey;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
     width: 100%;
-    margin: variables.$global-spacing-small auto;
     padding: variables.$global-padding-small;
+    margin: variables.$global-spacing-small auto;
   }
 
   * {
@@ -48,8 +48,8 @@ section.note {
   }
 
   > blockquote {
-    padding: 0;
     width: 100%;
+    padding: 0;
     color: inherit;
     background: inherit;
   }

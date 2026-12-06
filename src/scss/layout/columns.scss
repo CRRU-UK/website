@@ -2,10 +2,10 @@
 @use "../variables";
 
 .columns {
-  margin: variables.$global-spacing-large auto 0;
   display: flex;
   flex-direction: row;
   align-items: center;
+  margin: variables.$global-spacing-large auto 0;
 
   @include variables.breakpoint("small") {
     display: block;

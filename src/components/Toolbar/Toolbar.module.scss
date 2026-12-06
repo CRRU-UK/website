@@ -3,28 +3,28 @@
 $toolbar-height-small: 50px;
 
 .toolbar {
-  z-index: 20;
   position: sticky;
   top: 0;
-  margin: 0 auto;
-  padding: 0 variables.$global-padding-large;
+  z-index: 20;
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   max-width: variables.$global-catalogue-max-width;
   height: 80px;
-  border-bottom: 2px solid variables.$global-color-catalogue;
+  padding: 0 variables.$global-padding-large;
+  margin: 0 auto;
   background: rgba(variables.$global-color-background, 0.9);
+  border-bottom: 2px solid variables.$global-color-catalogue;
 
   @media (min-width: variables.$global-catalogue-max-width) {
-    border-left: 2px solid variables.$global-color-catalogue;
     border-right: 2px solid variables.$global-color-catalogue;
+    border-left: 2px solid variables.$global-color-catalogue;
   }
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
-    padding: 0;
     height: $toolbar-height-small;
+    padding: 0;
   }
 }
 
@@ -32,8 +32,8 @@ $toolbar-height-small: 50px;
   display: flex;
   flex-direction: row;
   align-items: center;
-  padding-left: variables.$global-padding-large * 2;
   height: 100%;
+  padding-left: variables.$global-padding-large * 2;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-medium) {
     padding-left: variables.$global-padding-medium * 2;
@@ -50,22 +50,22 @@ $toolbar-height-small: 50px;
   display: inline-flex;
   flex-direction: row;
   align-items: center;
-  padding: 0 15px;
   height: variables.$global-catalogue-input-height;
-  border-radius: variables.$global-border-radius;
+  padding: 0 15px;
   font-size: 16px;
+  font-weight: bold;
   line-height: 16px;
   color: rgba(variables.$global-color-body, 0.7);
-  font-weight: bold;
   text-decoration: none;
-  border: 2px solid variables.$global-color-catalogue;
   background: variables.$global-color-background;
+  border: 2px solid variables.$global-color-catalogue;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
     justify-content: center;
-    padding: 8px 10px;
     width: $toolbar-height-small;
     height: 100%;
+    padding: 8px 10px;
     font-size: 12px;
     line-height: 12px;
     border: 0;
@@ -91,25 +91,25 @@ $toolbar-height-small: 50px;
     border-color: variables.$global-color-primary-dark;
 
     @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
-      border-color: variables.$global-color-catalogue;
       background: variables.$global-color-catalogue-light;
+      border-color: variables.$global-color-catalogue;
     }
   }
 
   &::before,
   &::after {
-    opacity: 0.7;
     display: block;
     min-width: 16px;
     min-height: 16px;
     background: url("../../../public/images/icons/small-arrow.svg") center center no-repeat;
     background-size: contain;
+    opacity: 0.7;
   }
 }
 
 .button-previous::before {
-  content: "";
   margin-right: 10px;
+  content: "";
   transform: rotate(180deg);
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
@@ -118,8 +118,8 @@ $toolbar-height-small: 50px;
 }
 
 .button-next::after {
-  content: "";
   margin-left: 10px;
+  content: "";
 
   @include variables.breakpoint(variables.$global-catalogue-breakpoint-small) {
     margin-left: 0;
@@ -128,8 +128,8 @@ $toolbar-height-small: 50px;
 
 .button-disabled {
   pointer-events: none;
-  box-shadow: none;
   background: variables.$global-color-background-dark;
+  box-shadow: none;
 
   > span {
     opacity: 0.5;

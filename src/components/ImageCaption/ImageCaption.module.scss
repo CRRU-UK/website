@@ -1,22 +1,22 @@
 @use "../../scss/variables";
 
 .image {
-  z-index: 0;
   position: relative;
-  margin: variables.$global-spacing-large auto;
+  z-index: 0;
   width: 100%;
+  margin: variables.$global-spacing-large auto;
 
   @include variables.breakpoint("small") {
     margin: variables.$global-spacing-small auto;
   }
 
   > img {
-    z-index: 0;
     position: relative;
-    margin: 0 auto;
+    z-index: 0;
     display: block;
-    height: auto;
     width: 100%;
+    height: auto;
+    margin: 0 auto;
   }
 }
 
@@ -36,12 +36,12 @@ $icon-padding-small: 16px;
 $caption-size-small: $icon-size-small + ($icon-padding-small * 2);
 
 .caption {
-  overflow: visible;
-  z-index: 10;
   position: absolute;
   right: 0;
   bottom: 0;
+  z-index: 10;
   display: block;
+  overflow: visible;
 
   @include variables.breakpoint("small") {
     width: $icon-padding-small + ($icon-padding-small * 2);
@@ -55,26 +55,26 @@ $caption-size-small: $icon-size-small + ($icon-padding-small * 2);
 }
 
 .caption-button {
-  opacity: 0.5;
   z-index: 0;
-  padding: $icon-padding-large;
   width: $caption-size-large;
   height: $caption-size-large;
+  padding: $icon-padding-large;
+  opacity: 0.5;
 
   &::before {
-    content: "";
     display: block;
     width: $icon-size-large;
     height: $icon-size-large;
+    content: "";
     background: url("../../../public/images/icons/image-caption.svg") center center no-repeat
       transparent;
     background-size: contain;
   }
 
   @include variables.breakpoint("small") {
-    padding: $icon-padding-small;
     width: $caption-size-small;
     height: $caption-size-small;
+    padding: $icon-padding-small;
 
     &::before {
       width: $icon-size-small;
@@ -92,20 +92,20 @@ $easing-in: 0.6s variables.$global-transition-ease-out-expo;
 $easing-out: 0.6s variables.$global-transition-ease-in-expo;
 
 .caption-text {
-  pointer-events: none;
-  z-index: 10;
-  opacity: 0;
   position: absolute;
   right: $icon-padding-large;
   bottom: $caption-size-large;
-  padding: 10px;
+  z-index: 10;
   width: 200px;
+  padding: 10px;
   font-size: 14px;
   line-height: 20px;
   text-align: left;
+  pointer-events: none;
+  background: variables.$global-color-background;
   border-radius: 5px;
   box-shadow: 0 0 5px rgba(variables.$global-color-body, 0.3);
-  background: variables.$global-color-background;
+  opacity: 0;
   transform: translateY($icon-padding-large);
   transition:
     opacity $easing-in,

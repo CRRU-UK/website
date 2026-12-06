@@ -7,8 +7,8 @@
 }
 
 .news > a img {
-  z-index: 0;
   position: relative;
+  z-index: 0;
   display: block;
   width: 100%;
   height: 100%;
@@ -17,9 +17,9 @@
 
 .news > a > h4 {
   margin: 0;
+  font-family: variables.$global-font-primary;
   font-size: 18px;
   line-height: 26px;
-  font-family: variables.$global-font-primary;
 
   @include variables.breakpoint("small") {
     font-size: 16px;
@@ -33,27 +33,27 @@
 
 .image-container {
   position: relative;
+  aspect-ratio: 16 / 9;
   margin-bottom: 10px;
   overflow: hidden;
-  aspect-ratio: 16 / 9;
-  border-radius: variables.$global-border-radius;
   background: variables.$global-color-background;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
     margin-bottom: 8px;
   }
 
   &::before {
-    content: "";
-    z-index: 10;
     position: absolute;
-    left: 0;
     top: 0;
-    opacity: 0;
+    left: 0;
+    z-index: 10;
     display: block;
     width: 100%;
     height: 100%;
+    content: "";
     background: rgba(variables.$global-color-grey, 0.4);
+    opacity: 0;
     transition: opacity 1s variables.$global-transition-ease-out-expo;
   }
 }
@@ -65,21 +65,21 @@
 .subtitles {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-start;
   align-items: flex-start;
+  justify-content: flex-start;
 }
 
 .date,
 .category {
   display: flex;
   flex-direction: row;
-  justify-content: flex-start;
   align-items: center;
-  font-size: 14px;
-  line-height: 14px;
+  justify-content: flex-start;
   margin-top: 10px;
   margin-right: 15px;
+  font-size: 14px;
   font-weight: 500;
+  line-height: 14px;
   color: variables.$global-color-body;
 
   @include variables.breakpoint("small") {
@@ -91,21 +91,21 @@
 
   &::before {
     $size: 20px;
-
-    content: "";
     display: block;
-    margin-right: 5px;
     width: $size;
     height: $size;
+    margin-right: 5px;
+
+    content: "";
     background: center center no-repeat transparent;
     background-size: contain;
 
     @include variables.breakpoint("small") {
       $size: 14px;
-
-      margin-right: 4px;
       width: $size;
       height: $size;
+
+      margin-right: 4px;
     }
   }
 }

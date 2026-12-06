@@ -10,17 +10,17 @@ $circle-size-small: 10px + $line-size-small;
 $circle-margin-small: 8px;
 
 .timeline {
-  margin: 20px 0 0;
-  padding: 0;
   display: grid;
   grid-template-columns: repeat($row-items, 1fr);
   row-gap: 20px;
   width: 100%;
+  padding: 0;
+  margin: 20px 0 0;
   list-style: none;
 
   @include variables.breakpoint("small") {
-    margin-top: 15px;
     row-gap: 15px;
+    margin-top: 15px;
   }
 }
 
@@ -33,21 +33,21 @@ $circle-margin-small: 8px;
   margin: 0;
 
   &::before {
-    content: "";
-    z-index: 10;
     position: relative;
+    z-index: 10;
     display: block;
-    margin-bottom: $circle-margin-large;
     width: $circle-size-large;
     height: $circle-size-large;
+    margin-bottom: $circle-margin-large;
+    content: "";
     background: variables.$global-color-catalogue-light;
-    border-radius: 50%;
     border: $line-size-large solid variables.$global-color-catalogue;
+    border-radius: 50%;
 
     @include variables.breakpoint("small") {
-      margin-bottom: $circle-margin-small;
       width: $circle-size-small;
       height: $circle-size-small;
+      margin-bottom: $circle-margin-small;
       border-width: $line-size-small;
     }
   }
@@ -57,14 +57,14 @@ $circle-margin-small: 8px;
   }
 
   &::after {
-    content: "";
-    z-index: 0;
-    left: 0;
-    top: math.div($circle-size-large, 2) - math.div($line-size-large, 2);
     position: absolute;
+    top: math.div($circle-size-large, 2) - math.div($line-size-large, 2);
+    left: 0;
+    z-index: 0;
     display: block;
     width: 100%;
     height: $line-size-large;
+    content: "";
     background: variables.$global-color-catalogue;
 
     @include variables.breakpoint("small") {
@@ -100,8 +100,8 @@ $circle-margin-small: 8px;
   }
 
   &:first-child::after {
-    width: 50%;
     left: 50%;
+    width: 50%;
   }
 
   &:last-child::after {
@@ -110,8 +110,8 @@ $circle-margin-small: 8px;
 }
 
 .timeline.single > li::after {
-  content: none;
   display: none;
+  content: none;
 }
 
 .timeline > li > span {
