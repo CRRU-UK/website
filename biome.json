@@ -6,7 +6,13 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**", "!!**/.next", "!!**/coverage", "!**/*.gen.ts", "!public"]
+    "includes": [
+      "**",
+      "!!**/.next",
+      "!!**/coverage",
+      "!**/*.gen.ts",
+      "!public"
+    ]
   },
   "formatter": {
     "enabled": true,
@@ -16,6 +22,11 @@
     "lineWidth": 100,
     "bracketSameLine": false,
     "bracketSpacing": false
+  },
+  "json": {
+    "formatter": {
+      "expand": "always"
+    }
   },
   "linter": {
     "enabled": true,
@@ -37,7 +48,9 @@
         "useComponentExportOnlyModules": {
           "level": "warn",
           "options": {
-            "allowExportNames": ["getServerSideProps"]
+            "allowExportNames": [
+              "getServerSideProps"
+            ]
           }
         }
       }
@@ -63,7 +76,10 @@
   },
   "overrides": [
     {
-      "includes": ["**/*.test.ts", "**/*.test.tsx"],
+      "includes": [
+        "**/*.test.ts",
+        "**/*.test.tsx"
+      ],
       "linter": {
         "rules": {
           "suspicious": {
