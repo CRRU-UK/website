@@ -61,7 +61,6 @@ describe(PopulationMap, () => {
   });
 
   it("opens the overlay from the info button", () => {
-    // Scoped to `container` because this file's renders are never unmounted between tests
     const { container } = render(
       <PopulationMap trees={mockedTrees}>mocked overlay content</PopulationMap>,
     );
