@@ -8,14 +8,14 @@
 .breadcrumbs {
   display: flex;
   flex-flow: row wrap;
-  justify-content: flex-start;
   align-items: center;
-  margin: 0 auto;
-  padding: 5px variables.$global-padding-large;
+  justify-content: flex-start;
   width: 100%;
   max-width: variables.$global-max-width;
-  list-style: none;
+  padding: 5px variables.$global-padding-large;
+  margin: 0 auto;
   overflow: hidden;
+  list-style: none;
 
   &.wide {
     max-width: variables.$global-max-width-wide;
@@ -31,25 +31,25 @@
 }
 
 .breadcrumbs > li {
-  margin: 0;
   display: flex;
-  align-items: center;
   flex-direction: row;
+  align-items: center;
   justify-content: flex-start;
+  margin: 0;
 
   &::after {
-    content: "";
-    margin: 0 10px;
     display: block;
     width: 10px;
     height: 10px;
+    margin: 0 10px;
+    content: "";
     background: url("../../../public/images/icons/small-arrow.svg") center center no-repeat;
     background-size: contain;
 
     @include variables.breakpoint("small") {
-      margin: 0 5px;
       width: 8px;
       height: 8px;
+      margin: 0 5px;
       transform: translateY(1px);
     }
   }
@@ -64,12 +64,12 @@
   $font-size: 14px;
 
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   padding: 10px 0;
   font-size: $font-size;
-  line-height: $font-size;
   font-weight: 700;
+  line-height: $font-size;
   color: variables.$global-color-body;
 
   @include variables.breakpoint("small") {

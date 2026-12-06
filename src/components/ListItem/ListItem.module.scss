@@ -5,15 +5,15 @@
   display: flex;
   flex-direction: row;
   align-items: center;
-  margin-bottom: math.div(variables.$global-spacing-large, 2);
   padding: math.div(variables.$global-padding-large, 2);
-  border-radius: variables.$global-border-radius;
+  margin-bottom: math.div(variables.$global-spacing-large, 2);
   border: 2px solid variables.$global-color-background-dark;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
     align-items: flex-start;
-    margin-bottom: math.div(variables.$global-spacing-small, 2);
     padding: math.div(variables.$global-padding-small, 2);
+    margin-bottom: math.div(variables.$global-spacing-small, 2);
   }
 }
 
@@ -22,9 +22,9 @@
   padding-right: variables.$global-padding-large;
 
   @include variables.breakpoint("small") {
+    width: 100px;
     padding-top: 5px;
     padding-right: variables.$global-padding-small;
-    width: 100px;
   }
 }
 
@@ -58,8 +58,8 @@
 }
 
 .title {
-  margin: 0;
   padding-right: 10px;
+  margin: 0;
 
   @include variables.breakpoint("small") {
     padding-right: 5px;
@@ -81,18 +81,18 @@
 }
 
 .category {
-  margin: 0 0 auto;
   padding: 6px 8px;
+  margin: 0 0 auto;
   font-size: 12px;
-  line-height: 12px;
-  border-radius: 5px;
-  text-transform: uppercase;
-  text-align: center;
   font-weight: 700;
+  line-height: 12px;
+  text-align: center;
+  text-transform: uppercase;
+  border-radius: 5px;
 
   @include variables.breakpoint("small") {
-    margin: 5px auto 10px 0;
     padding: 4px 8px;
+    margin: 5px auto 10px 0;
     font-size: 10px;
     line-height: 10px;
   }
@@ -112,7 +112,7 @@ $categories: (
 @each $style, $text, $background, $border in $categories {
   .category-style-#{$style} {
     color: $text;
-    border: 2px solid $border;
     background: $background;
+    border: 2px solid $border;
   }
 }

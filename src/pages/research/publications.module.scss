@@ -19,23 +19,23 @@
   flex-direction: row;
   align-items: flex-start;
   justify-content: space-between;
-  margin-bottom: math.div(variables.$global-spacing-large, 2);
   padding: math.div(variables.$global-padding-large, 2);
-  border-radius: variables.$global-border-radius;
+  margin-bottom: math.div(variables.$global-spacing-large, 2);
   border: 2px solid variables.$global-color-background-dark;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
-    margin-bottom: math.div(variables.$global-spacing-small, 2);
     padding: math.div(variables.$global-padding-small, 2);
+    margin-bottom: math.div(variables.$global-spacing-small, 2);
   }
 }
 
 .item .image {
-  margin-right: math.div(variables.$global-spacing-large, 2);
   display: block;
   width: 100%;
   max-width: 100px;
   height: auto;
+  margin-right: math.div(variables.$global-spacing-large, 2);
   border: 1px solid variables.$global-color-body-dark;
 
   @include variables.breakpoint("small") {
@@ -74,8 +74,8 @@
 
 .title {
   margin-right: 20px;
-  font-weight: 700;
   font-size: inherit;
+  font-weight: 700;
   line-height: inherit;
 
   @include variables.breakpoint("small") {
@@ -84,25 +84,25 @@
 }
 
 .category {
-  margin-left: auto;
   display: inline-flex;
   align-content: center;
   align-items: center;
-  padding: 0 10px;
   height: 26px;
+  padding: 0 10px;
+  margin-left: auto;
   font-size: 12px;
-  line-height: 12px;
-  border-radius: variables.$global-border-radius;
-  white-space: nowrap;
-  text-transform: uppercase;
   font-weight: 700;
+  line-height: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
-    margin: 5px auto 10px 0;
+    height: 18px;
     padding: 0 8px;
+    margin: 5px auto 10px 0;
     font-size: 10px;
     line-height: 10px;
-    height: 18px;
     border-radius: 5px;
   }
 }
@@ -131,8 +131,8 @@
   display: table;
   margin-top: 10px;
   font-size: 16px;
-  line-height: 24px;
   font-weight: 700;
+  line-height: 24px;
 
   @include variables.breakpoint("small") {
     margin-left: auto;

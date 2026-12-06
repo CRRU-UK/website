@@ -32,10 +32,10 @@
 .dolphin {
   $rotation: 80deg;
   $distance: 150%;
+  transform-origin: center;
+  transform-box: fill-box;
 
   animation: dolphin 2s infinite variables.$global-transition-ease-in-out-quart;
-  transform-box: fill-box;
-  transform-origin: center;
   animation-delay: -0.5s;
 
   @keyframes dolphin {
@@ -55,10 +55,10 @@
 
 .whale {
   $distance: 100%;
+  transform-origin: center;
+  transform-box: fill-box;
 
   animation: whale 2s infinite variables.$global-transition-ease-in-out-quart;
-  transform-box: fill-box;
-  transform-origin: center;
   animation-delay: -1.4s;
 
   @keyframes whale {

@@ -2,11 +2,11 @@
 
 .highlight {
   width: calc(100% + (variables.$global-padding-large * 2));
+  padding: variables.$global-padding-large;
   margin: variables.$global-spacing-large auto;
   margin-left: -(variables.$global-spacing-large);
-  padding: variables.$global-padding-large;
-  border-radius: variables.$global-border-radius;
   background: variables.$global-color-secondary;
+  border-radius: variables.$global-border-radius;
 
   > *:first-child {
     margin-top: 0;
@@ -27,9 +27,9 @@
 
   @include variables.breakpoint("small") {
     width: calc(100% + (variables.$global-padding-small * 2));
+    padding: variables.$global-padding-small;
     margin: variables.$global-spacing-small auto;
     margin-left: -(variables.$global-spacing-small);
-    padding: variables.$global-padding-small;
   }
 
   &,
