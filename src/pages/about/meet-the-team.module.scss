@@ -5,16 +5,16 @@
   display: flex;
   flex-direction: row;
   align-items: flex-start;
-  margin-bottom: math.div(variables.$global-spacing-large, 2);
   padding: math.div(variables.$global-padding-large, 2);
-  border-radius: variables.$global-border-radius;
+  margin-bottom: math.div(variables.$global-spacing-large, 2);
   border: 2px solid variables.$global-color-background-dark;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
-    align-items: flex-start;
     flex-direction: column;
-    margin-bottom: math.div(variables.$global-spacing-small, 2);
+    align-items: flex-start;
     padding: math.div(variables.$global-padding-small, 2);
+    margin-bottom: math.div(variables.$global-spacing-small, 2);
   }
 }
 
@@ -79,8 +79,8 @@
 }
 
 .right {
-  padding-left: variables.$global-padding-large;
   width: 100%;
+  padding-left: variables.$global-padding-large;
 
   @include variables.breakpoint("small") {
     padding-left: 0;
@@ -96,30 +96,30 @@
 }
 
 .qualification {
-  margin-right: 10px;
   display: inline-flex;
   align-content: center;
   align-items: center;
-  padding: 0 10px;
   height: 26px;
+  padding: 0 10px;
+  margin-right: 10px;
   font-size: 12px;
-  line-height: 12px;
-  border-radius: variables.$global-border-radius;
-  white-space: nowrap;
-  text-transform: uppercase;
   font-weight: 700;
+  line-height: 12px;
   color: variables.$global-color-background;
+  text-transform: uppercase;
+  white-space: nowrap;
   background: variables.$global-color-primary-dark;
+  border-radius: variables.$global-border-radius;
 
   &:last-child {
     margin-right: 0;
   }
 
   @include variables.breakpoint("small") {
+    height: 18px;
     padding: 0 8px;
     font-size: 10px;
     line-height: 10px;
-    height: 18px;
     border-radius: 5px;
   }
 }

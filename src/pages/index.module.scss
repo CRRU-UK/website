@@ -5,11 +5,11 @@
 // Banner
 
 .banner {
-  z-index: 0;
   position: relative;
+  z-index: 0;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   width: 100%;
   height: calc(100vh - variables.$global-header-height-large - variables.$global-spacing-large);
   min-height: 600px;
@@ -28,8 +28,8 @@
 }
 
 .banner-text {
-  z-index: 10;
   position: relative;
+  z-index: 10;
   max-width: 1110px;
   padding: 0 variables.$global-padding-large variables.$global-header-height-large;
   text-align: center;
@@ -43,8 +43,8 @@
     font-family: variables.$global-font-primary;
     font-size: 48px;
     line-height: 68px;
-    text-shadow: 0 0 8px rgba(#000, 80%);
     color: variables.$global-color-background;
+    text-shadow: 0 0 8px rgba(#000, 80%);
 
     @include variables.breakpoint("medium") {
       font-size: 32px;
@@ -62,16 +62,16 @@
 .banner-cta {
   display: inline-flex;
   flex-direction: row;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   padding: 15px;
   font-size: 22px;
   line-height: 22px;
-  border-radius: variables.$global-border-radius;
+  color: variables.$global-color-body;
   text-align: center;
   text-decoration: none;
-  color: variables.$global-color-body;
   background: variables.$global-color-secondary;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
     padding: 10px;
@@ -83,19 +83,19 @@
     $size: 18px;
 
     display: block;
-    margin-top: 2px;
-    margin-left: 20px;
     width: $size;
     height: $size;
+    margin-top: 2px;
+    margin-left: 20px;
     transform: translateX(-5px);
     transition: transform 0.6s variables.$global-transition-ease-out-expo;
 
     @include variables.breakpoint("small") {
       $size: 12px;
-
-      margin-left: 10px;
       width: $size;
       height: $size;
+
+      margin-left: 10px;
       transform: none;
     }
 
@@ -105,10 +105,10 @@
   }
 
   &:hover {
-    opacity: 1;
     color: inherit;
     text-decoration: underline;
     background: color.adjust(variables.$global-color-secondary, $blackness: 10%);
+    opacity: 1;
 
     > svg {
       transform: translateX(0);
@@ -117,21 +117,21 @@
 }
 
 .banner > video {
-  z-index: 0;
   position: absolute;
-  left: 0;
   top: 0;
+  left: 0;
+  z-index: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
 .video-toggle {
-  opacity: 0.5;
-  z-index: 20;
   position: absolute;
   top: variables.$global-spacing-large;
   right: variables.$global-spacing-large;
+  z-index: 20;
+  opacity: 0.5;
 
   @include variables.breakpoint("small") {
     top: 0;
@@ -141,11 +141,11 @@
 
   &::after {
     $icon-size: 48px;
-
-    content: "";
     display: block;
     width: $icon-size;
     height: $icon-size;
+
+    content: "";
     background: center center no-repeat;
     background-size: contain;
 
@@ -173,8 +173,8 @@
 // Highlights
 
 .highlights {
-  z-index: 10;
   position: relative;
+  z-index: 10;
   display: flex;
   justify-content: space-between;
   width: calc(100vw - (variables.$global-padding-large * 2));
@@ -184,44 +184,44 @@
   transform: translateY(-(variables.$global-header-height-large));
 
   @include variables.breakpoint("small") {
-    width: 100%;
-    margin: 0 auto;
-    padding: 0;
     flex-direction: column;
+    width: 100%;
+    padding: 0;
+    margin: 0 auto;
     transform: none;
   }
 }
 
 .highlights-item {
-  z-index: 0;
   position: relative;
+  z-index: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: flex-start;
-  padding: variables.$global-padding-large;
   width: 100%;
   aspect-ratio: 2 / 1;
-  text-decoration: none;
-  border-radius: variables.$global-border-radius;
-  background: variables.$global-color-grey;
+  padding: variables.$global-padding-large;
   overflow: hidden;
+  text-decoration: none;
+  background: variables.$global-color-grey;
+  border-radius: variables.$global-border-radius;
 
   &:first-child {
     margin-right: variables.$global-spacing-large;
   }
 
   &::before {
-    content: "";
-    z-index: 20;
     position: absolute;
-    left: 0;
     top: 0;
-    opacity: 0;
+    left: 0;
+    z-index: 20;
     display: block;
     width: 100%;
     height: 100%;
+    content: "";
     background: rgba(variables.$global-color-grey, 0.4);
+    opacity: 0;
     transition: opacity 1s variables.$global-transition-ease-out-expo;
   }
 
@@ -230,13 +230,13 @@
   }
 
   &::after {
-    content: "";
-    z-index: 10;
     position: absolute;
-    left: 0;
     top: 0;
+    left: 0;
+    z-index: 10;
     width: 100%;
     height: 50%;
+    content: "";
     background: linear-gradient(
       180deg,
       rgba(variables.$global-color-blue, 0.8) 0%,
@@ -249,8 +249,8 @@
   }
 
   @include variables.breakpoint("small") {
-    margin-top: variables.$global-spacing-small;
     padding: variables.$global-padding-small;
+    margin-top: variables.$global-spacing-small;
     border-radius: 0;
 
     &:first-child {
@@ -261,8 +261,8 @@
 
 .highlights-item-title,
 .highlights-item-subtitle {
-  z-index: 30;
   position: relative;
+  z-index: 30;
   display: block;
   color: variables.$global-color-background;
 }
@@ -270,8 +270,8 @@
 .highlights-item-title {
   display: flex;
   flex-direction: row;
-  justify-content: flex-start;
   align-items: center;
+  justify-content: flex-start;
   margin-bottom: 10px;
   font-family: variables.$global-font-primary;
   font-size: 26px;
@@ -285,11 +285,11 @@
 
   &::after {
     $size: 28px;
-
-    content: "";
     display: block;
     width: $size;
     height: $size;
+
+    content: "";
     background: url("../../public/images/icons/right-arrow.svg") center center no-repeat transparent;
     background-size: contain;
     transform: translateY(4px);
@@ -319,8 +319,8 @@
 
 .highlights-item-subtitle {
   font-size: 20px;
-  line-height: 20px;
   font-weight: 700;
+  line-height: 20px;
 
   @include variables.breakpoint("medium") {
     font-size: 18px;
@@ -334,10 +334,10 @@
 }
 
 .highlights-item > img {
-  z-index: 0;
   position: absolute;
-  left: 0;
   top: 0;
+  left: 0;
+  z-index: 0;
   display: block;
   width: 100%;
   height: 100%;
@@ -351,27 +351,27 @@
 // News
 
 .news {
-  margin: (variables.$global-spacing-large * 2) auto 0;
-  padding: 0 variables.$global-padding-large;
   max-width: variables.$global-max-width * 2;
+  padding: 0 variables.$global-padding-large;
+  margin: (variables.$global-spacing-large * 2) auto 0;
 
   @include variables.breakpoint("small") {
-    margin: (variables.$global-spacing-small * 2) auto 0;
-    padding: 0 variables.$global-padding-small;
     max-width: none;
+    padding: 0 variables.$global-padding-small;
+    margin: (variables.$global-spacing-small * 2) auto 0;
   }
 }
 
 .news > h2 {
   display: flex;
-  margin-top: 0;
-  align-items: center;
   flex-direction: row;
+  align-items: center;
   justify-content: flex-start;
-  white-space: nowrap;
+  margin-top: 0;
+  font-family: variables.$global-font-primary;
   font-size: 32px;
   line-height: 32px;
-  font-family: variables.$global-font-primary;
+  white-space: nowrap;
 
   @include variables.breakpoint("small") {
     font-size: 22px;
@@ -379,21 +379,21 @@
   }
 
   &::after {
-    content: "";
-    margin-left: 20px;
     display: block;
     width: 100%;
     height: 2px;
+    margin-left: 20px;
+    content: "";
     background: color.adjust(variables.$global-color-grey, $alpha: -0.5);
   }
 }
 
 .news-container {
-  margin: variables.$global-spacing-large 0 (variables.$global-spacing-large * 2);
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
   align-items: flex-start;
+  justify-content: space-between;
+  margin: variables.$global-spacing-large 0 (variables.$global-spacing-large * 2);
 
   @include variables.breakpoint("small") {
     flex-direction: column;
@@ -402,17 +402,17 @@
 }
 
 .news-container > * {
-  margin-right: variables.$global-spacing-large;
   width: calc(100% / 3);
+  margin-right: variables.$global-spacing-large;
 
   &:last-child {
     margin-right: 0;
   }
 
   @include variables.breakpoint("small") {
+    width: 100%;
     margin-right: 0;
     margin-bottom: variables.$global-spacing-small;
-    width: 100%;
 
     &:last-child {
       margin-bottom: 0;

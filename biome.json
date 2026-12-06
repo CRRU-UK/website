@@ -15,7 +15,7 @@
     "lineEnding": "lf",
     "lineWidth": 100,
     "bracketSameLine": false,
-    "bracketSpacing": true
+    "bracketSpacing": false
   },
   "linter": {
     "enabled": true,

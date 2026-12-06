@@ -3,22 +3,22 @@
 
 .taxonomy {
   $spacing: 15px;
-
-  margin: 0 auto;
-  padding: math.div(variables.$global-padding-large, 2);
   display: grid;
-  align-items: start;
-  justify-content: space-between;
   grid-template-columns: 1fr 1fr 1fr;
   gap: $spacing $spacing;
+  align-items: start;
+  justify-content: space-between;
   width: 100%;
-  border-radius: variables.$global-border-radius;
+  padding: math.div(variables.$global-padding-large, 2);
+
+  margin: 0 auto;
   list-style: none;
   background: variables.$global-color-secondary;
+  border-radius: variables.$global-border-radius;
 
   @include variables.breakpoint("small") {
-    padding: math.div(variables.$global-padding-small, 2);
     grid-template-columns: 1fr 1fr;
+    padding: math.div(variables.$global-padding-small, 2);
   }
 
   > li {

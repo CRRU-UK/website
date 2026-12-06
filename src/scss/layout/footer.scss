@@ -16,19 +16,19 @@
 }
 
 .top-link > a {
-  padding: 5px;
   display: flex;
   flex-direction: row;
   align-content: center;
   align-items: center;
+  padding: 5px;
   color: variables.$global-color-body;
 
   &::before {
-    content: "";
     display: block;
-    margin-right: 10px;
     width: 18px;
     height: 18px;
+    margin-right: 10px;
+    content: "";
     background: center center no-repeat url("../../../public/images/icons/large-arrow.svg");
     background-size: contain;
   }
@@ -56,17 +56,17 @@ footer .footer-wrapper {
   position: relative;
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   padding: variables.$global-spacing-large variables.$global-spacing-large
     variables.$global-spacing-large;
   color: variables.$global-color-background;
   background: variables.$global-color-body;
 
   @include variables.breakpoint("small") {
+    flex-direction: column;
     padding: variables.$global-spacing-small variables.$global-spacing-small
       (variables.$global-spacing-small * 2);
-    flex-direction: column;
   }
 }
 
@@ -77,22 +77,22 @@ footer .background {
 }
 
 footer ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
   display: flex;
   flex-direction: row;
   justify-content: flex-start;
+  padding: 0;
+  margin: 0;
+  list-style: none;
 
   @include variables.breakpoint("small") {
-    margin: 0 auto;
     justify-content: center;
+    margin: 0 auto;
   }
 }
 
 footer ul > li {
-  margin: 0;
   padding: 0;
+  margin: 0;
 
   @include variables.breakpoint("small") {
     text-align: center;
@@ -106,14 +106,14 @@ footer .footer-left {
   flex-direction: row;
   align-items: center;
   justify-content: flex-start;
-  margin-right: auto;
   padding-right: 10px;
+  margin-right: auto;
 
   @include variables.breakpoint("small") {
-    margin: 0 0 variables.$global-spacing-small;
-    padding: 0;
-    align-items: flex-start;
     flex-direction: column;
+    align-items: flex-start;
+    padding: 0;
+    margin: 0 0 variables.$global-spacing-small;
   }
 }
 
@@ -175,11 +175,11 @@ footer .footer-left .footer-links li {
 }
 
 footer .footer-left .footer-links li a.external::after {
-  content: "";
   display: inline-block;
-  margin-left: 5px;
   width: 10px;
   height: 10px;
+  margin-left: 5px;
+  content: "";
   background: url("../../../public/images/icons/external-light.svg") center center no-repeat
     transparent;
   background-size: contain;
@@ -215,15 +215,15 @@ footer .footer-left .footer-credits {
 // Footer right
 
 footer .footer-right {
-  margin-left: auto;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: flex-end;
+  justify-content: center;
+  margin-left: auto;
 
   @include variables.breakpoint("small") {
-    margin: 0 auto;
     align-items: center;
+    margin: 0 auto;
   }
 }
 
